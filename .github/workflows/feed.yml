@@ -1,0 +1,60 @@
+name: Vulnerability feed
+
+# Builds v1/feed.json once a day from CISA KEV + NVD and commits it to main.
+# The Patchwise app downloads https://raw.githubusercontent.com/blue-code/patchwise-feed/main/v1/feed.json
+# If a run fails, an issue labelled feed-failure is opened (GitHub notifies the owner).
+on:
+  schedule:
+    - cron: "17 21 * * *" # 06:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: feed
+  cancel-in-progress: false
+
+jobs:
+  build-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unit tests for the feed builder
+        run: python3 -I -m unittest discover -s tests -v
+
+      - name: Build feed
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+        run: |
+          mkdir -p out
+          python3 -I build_feed.py --products products.json --cache cache/nvd-cache.json --out out/feed.json --stats out/stats.json
+
+      - name: Commit the new feed
+        run: |
+          set -e
+          cp out/feed.json out/stats.json v1/
+          git config user.name "patchwise-feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v1/feed.json v1/stats.json cache/nvd-cache.json
+          git commit -m "feed: $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "No changes"; exit 0; }
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Open an issue when the feed fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create feed-failure --color B60205 --description "Daily vulnerability feed failed" 2>/dev/null || true
+          existing=$(gh issue list --label feed-failure --state open --json number --jq '.[0].number')
+          body="The daily vulnerability feed failed: $RUN_URL. The app keeps using the last good feed and shows '확인 필요' once it is 7 days old."
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "Vulnerability feed failed" --label feed-failure --body "$body"
+          fi

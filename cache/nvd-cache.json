@@ -1,0 +1,2864 @@
+{
+ "CVE-2007-5659": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.1.2"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.1.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2008-0655": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.1.2"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.1.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2008-2992": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "8.1.2"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "8.1.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2009-0927": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "7.1.1",
+    "startIncluding": "7.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.1.3",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.1",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2009-1862": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "9.1.2",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "9.1.2",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:flash_player",
+    "endIncluding": "9.0.159.0",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:flash_player",
+    "endIncluding": "10.0.22.87",
+    "startIncluding": "10.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2009-3459": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "7.1.4",
+    "startIncluding": "7.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.1.7",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.2",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "7.1.4",
+    "startIncluding": "7.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.1.7",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.2",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2009-3953": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "7.1.4",
+    "startIncluding": "7.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.2",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.3",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "suse:linux_enterprise_debuginfo",
+    "exact": "11"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2009-4324": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.2",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.3",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.2",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.3",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "suse:linux_enterprise_debuginfo",
+    "exact": "11"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2010-0188": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.2.1",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.3.1",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.2.1",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.3.1",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2010-0840": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.4.2_25"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2010-2883": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "8.2.5",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.4",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "8.2.5",
+    "startIncluding": "8.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.4",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2011-2462": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "10.1.1"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "10.1.1"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "9.4.6",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2011-3544": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jdk",
+    "endExcluding": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "endExcluding": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "redhat:satellite_with_embedded_oracle",
+    "exact": "5.4"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2012-0507": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "sun:jre",
+    "exact": "1.5.0"
+   },
+   {
+    "cpe": "sun:jre",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2012-1723": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jdk",
+    "endIncluding": "1.4.2_37"
+   },
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.5.0"
+   },
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "endIncluding": "1.4.2_37"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.5.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "redhat:icedtea6",
+    "endExcluding": "1.10.8"
+   },
+   {
+    "cpe": "redhat:icedtea6",
+    "endExcluding": "1.11.3",
+    "startIncluding": "1.11.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2012-4681": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2012-5076": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-0422": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jdk",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-0431": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "oracle:openjdk",
+    "exact": "7"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-0640": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.5.4",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "10.1.6",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "11.0.02",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "10.1.6",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "11.0.02",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.5.4",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-0641": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.5.4",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "10.1.6",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "11.0.02",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "10.1.6",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "11.0.02",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.5.4",
+    "startIncluding": "9.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-1675": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "21.0"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "17.0.6",
+    "startIncluding": "17.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "17.0.6"
+   },
+   {
+    "cpe": "mozilla:thunderbird_esr",
+    "endExcluding": "17.0.6",
+    "startIncluding": "17.0"
+   },
+   {
+    "cpe": "redhat:gluster_storage_server_for_on-premise",
+    "exact": "2.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-1690": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "22.0"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "17.0.7",
+    "startIncluding": "17.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "17.0.7"
+   },
+   {
+    "cpe": "mozilla:thunderbird_esr",
+    "endExcluding": "17.0.7",
+    "startIncluding": "17.0"
+   },
+   {
+    "cpe": "redhat:gluster_storage_server_for_on-premise",
+    "exact": "2.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-2423": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-2465": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.7.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.6.0"
+   },
+   {
+    "cpe": "oracle:jre",
+    "exact": "1.5.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-2729": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.5.5",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "10.1.7",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "11.0.03",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.5.5",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "10.1.7",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "11.0.03",
+    "startIncluding": "11.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2013-3346": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "9.5.5",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "10.1.7",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "11.0.03",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "9.5.5",
+    "startIncluding": "9.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "10.1.7",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "11.0.03",
+    "startIncluding": "11.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2014-0496": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "10.1.9",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "11.0.6",
+    "startIncluding": "11.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2014-0546": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "10.1.11",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "11.0.08",
+    "startIncluding": "11.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "10.1.11",
+    "startIncluding": "10.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "11.0.08",
+    "startIncluding": "11.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2015-2590": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "redhat:satellite",
+    "exact": "5.6"
+   },
+   {
+    "cpe": "redhat:satellite",
+    "exact": "5.7"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2015-4495": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "39.0.3"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "38.1.1",
+    "startIncluding": "38.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2015-4902": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "redhat:satellite",
+    "exact": "5.6"
+   },
+   {
+    "cpe": "redhat:satellite",
+    "exact": "5.7"
+   },
+   {
+    "cpe": "suse:linux_enterprise_module_for_legacy",
+    "exact": "12"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2016-1646": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "49.0.2623.108"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2016-3351": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "microsoft:internet_explorer",
+    "exact": "9"
+   },
+   {
+    "cpe": "microsoft:internet_explorer",
+    "exact": "10"
+   },
+   {
+    "cpe": "microsoft:internet_explorer",
+    "exact": "11"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2016-3427": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:jrockit",
+    "exact": "r28.3.9"
+   },
+   {
+    "cpe": "netapp:storagegrid",
+    "endIncluding": "9.0.4"
+   },
+   {
+    "cpe": "netapp:vasa_provider_for_clustered_data_ontap",
+    "startIncluding": "7.2"
+   },
+   {
+    "cpe": "netapp:virtual_storage_console",
+    "startIncluding": "7.2"
+   },
+   {
+    "cpe": "apache:cassandra",
+    "endExcluding": "2.1.22",
+    "startIncluding": "2.1.0"
+   },
+   {
+    "cpe": "apache:cassandra",
+    "endExcluding": "2.2.18",
+    "startIncluding": "2.2.0"
+   },
+   {
+    "cpe": "apache:cassandra",
+    "endExcluding": "3.0.22",
+    "startIncluding": "3.0.0"
+   },
+   {
+    "cpe": "apache:cassandra",
+    "endExcluding": "3.11.8",
+    "startIncluding": "3.11.0"
+   },
+   {
+    "cpe": "redhat:satellite",
+    "exact": "5.6"
+   },
+   {
+    "cpe": "redhat:satellite",
+    "exact": "5.7"
+   },
+   {
+    "cpe": "suse:linux_enterprise_module_for_legacy",
+    "exact": "12"
+   },
+   {
+    "cpe": "suse:manager",
+    "exact": "2.1"
+   },
+   {
+    "cpe": "suse:manager_proxy",
+    "exact": "2.1"
+   },
+   {
+    "cpe": "suse:openstack_cloud",
+    "exact": "5"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2016-5198": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "54.0.2840.90"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "54.0.2840.85"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "54.0.2840.87"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2016-7200": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2016-7201": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2016-9079": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "45.5.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "50.0.2"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "45.5.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2017-0037": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "microsoft:internet_explorer",
+    "exact": "11"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2017-5030": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "57.0.2987.98"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "57.0.2987.108"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2017-5070": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "59.0.3071.86"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "59.0.3071.92"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2018-17463": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "70.0.3538.67"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2018-17480": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "71.0.3578.80"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2018-20250": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "rarlab:winrar",
+    "endIncluding": "5.61"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2018-4344": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2018-4990": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "15.006.30417",
+    "startIncluding": "15.006.30060"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "18.011.20038",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "17.011.30079",
+    "startIncluding": "17.011.30059"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "15.006.30417",
+    "startIncluding": "15.006.30060"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "18.011.20038",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "17.011.30079",
+    "startIncluding": "17.011.30059"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2018-6065": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "65.0.3325.146"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-11634": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "citrix:workspace",
+    "endExcluding": "1904"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-11707": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "60.7.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "67.0.3"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "60.7.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-11708": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "60.7.2"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "67.0.4"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "60.7.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-13720": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "78.0.3904.87"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-17026": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "68.4.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "72.0.1"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "68.4.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-5786": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "72.0.3626.121"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-5825": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "73.0.3683.86"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-7286": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2019-8506": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:icloud",
+    "endExcluding": "7.11"
+   },
+   {
+    "cpe": "apple:itunes",
+    "endExcluding": "12.9.4"
+   },
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "12.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2019-8605": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2020-0878": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "microsoft:internet_explorer",
+    "exact": "11"
+   },
+   {
+    "cpe": "microsoft:internet_explorer",
+    "exact": "9"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-15999": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "86.0.4240.111"
+   },
+   {
+    "cpe": "freetype:freetype",
+    "endExcluding": "2.10.4",
+    "startIncluding": "2.6.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-16009": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "cefsharp:cefsharp",
+    "endExcluding": "86.0.241"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "86.0.4240.183"
+   },
+   {
+    "cpe": "microsoft:edge",
+    "endExcluding": "86.0.622.63"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "86.0.4240.183"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-16010": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "86.0.4240.185"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-16013": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "86.0.4240.198"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-16017": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "86.0.4240.198"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-27930": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2020-27932": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:icloud",
+    "endExcluding": "11.5"
+   },
+   {
+    "cpe": "apple:itunes",
+    "endExcluding": "12.11"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-27950": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2020-3153": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "cisco:anyconnect_secure_mobility_client",
+    "endExcluding": "4.8.02042"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-3433": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "cisco:anyconnect_secure_mobility_client",
+    "endExcluding": "4.9.00086"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-3837": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2020-6418": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "80.0.3987.122"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-6572": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "81.0.4044.92"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-6819": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "68.6.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "74.0.1"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "68.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-6820": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "68.6.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "74.0.1"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "68.7.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-9715": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "15.006.30523",
+    "startIncluding": "15.006.30060"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "20.009.20074",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "17.011.30171",
+    "startIncluding": "17.011.30059"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "exact": "20.001.30002"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "15.006.30523",
+    "startIncluding": "15.006.30060"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "20.009.20074",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "17.011.30171",
+    "startIncluding": "17.011.30059"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "exact": "20.001.30002"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2020-9859": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2020-9907": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2021-1782": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2021-1789": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "webkitgtk:webkitgtk",
+    "endExcluding": "2.30.6"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21017": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "17.011.30188",
+    "startIncluding": "17.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "20.001.30018",
+    "startIncluding": "20.0"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "20.013.20074"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "17.011.30188",
+    "startIncluding": "17.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "20.001.300183",
+    "startIncluding": "20.0"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "20.013.20074"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21148": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "88.0.4324.150"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21166": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "89.0.4389.72"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21193": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "89.0.4389.90"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21206": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "89.0.4389.128"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21220": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "89.0.4389.128"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-21224": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "90.0.4430.85"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-28550": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "21.001.20150",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "21.001.20150",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "17.011.30194",
+    "startIncluding": "17.011.30059"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "20.001.30020",
+    "startIncluding": "20.001.30005"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "17.011.30194",
+    "startIncluding": "17.011.30059"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "20.001.30020",
+    "startIncluding": "20.001.30005"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "21.001.20149",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "21.001.20149",
+    "startIncluding": "15.008.20082"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30533": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "91.0.4472.77"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30551": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "91.0.4472.101"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30554": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "91.0.4472.114"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30563": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "91.0.4472.164"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30632": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "93.0.4577.82"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30633": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "93.0.4577.82"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30661": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "14.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30663": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "14.1.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30665": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2021-30807": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2021-30860": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "xpdfreader:xpdf",
+    "endExcluding": "4.04"
+   },
+   {
+    "cpe": "freedesktop:poppler",
+    "endExcluding": "22.09.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-30883": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2021-30952": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "15.2"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk",
+    "endExcluding": "2.34.4"
+   },
+   {
+    "cpe": "wpewebkit:wpe_webkit",
+    "endExcluding": "2.34.4"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-37973": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "94.0.4606.61"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-37975": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "94.0.4606.71"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-37976": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "94.0.4606.71"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-38000": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "95.0.4638.69"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-38003": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "95.0.4638.69"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2021-4102": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "96.0.4664.110"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-0609": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "98.0.4758.102"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-1096": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "99.0.4844.84"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-1364": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "100.0.4896.127"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-26485": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "91.6.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "97.0.2"
+   },
+   {
+    "cpe": "mozilla:firefox_focus",
+    "endExcluding": "97.3.0"
+   },
+   {
+    "cpe": "mozilla:firefox_mobile",
+    "endExcluding": "97.3.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "91.6.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-26486": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "91.6.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "97.0.2"
+   },
+   {
+    "cpe": "mozilla:firefox_focus",
+    "endExcluding": "97.3.0"
+   },
+   {
+    "cpe": "mozilla:firefox_mobile",
+    "endExcluding": "97.3.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "91.6.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-26771": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2022-2856": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "104.0.5112.101"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "104.0.5112.102"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-3038": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "105.0.5195.52"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-3075": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "105.0.5195.102"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-32793": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2022-3723": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "107.0.5304.87"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-4135": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "107.0.5304.121"
+   },
+   {
+    "cpe": "microsoft:edge",
+    "endExcluding": "107.0.1418.62"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "107.0.5304.150"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-4262": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "108.0.5359.94"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-48503": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "15.6"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2022-48618": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2023-2033": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "112.0.5615.121"
+   },
+   {
+    "cpe": "couchbase:couchbase_server",
+    "endExcluding": "7.1.5"
+   },
+   {
+    "cpe": "couchbase:couchbase_server",
+    "exact": "7.2.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-2136": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "112.0.5615.137"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-21608": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "22.003.20282",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "22.003.20282",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endIncluding": "22.003.20281",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endIncluding": "22.003.20281",
+    "startIncluding": "15.008.20082"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endIncluding": "20.005.30418",
+    "startIncluding": "20.001.30005"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endIncluding": "20.005.30418",
+    "startIncluding": "20.001.30005"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-23529": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-26369": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "20.005.30524",
+    "startIncluding": "20.001.3005"
+   },
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endExcluding": "23.006.20320",
+    "startIncluding": "15.007.20033"
+   },
+   {
+    "cpe": "adobe:acrobat_reader",
+    "endExcluding": "20.005.30524",
+    "startIncluding": "20.001.3005"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endExcluding": "23.006.20320",
+    "startIncluding": "15.007.20033"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-28204": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.5"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-28205": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.4.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-3079": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "114.0.5735.110"
+   },
+   {
+    "cpe": "couchbase:couchbase_server",
+    "endExcluding": "7.1.5"
+   },
+   {
+    "cpe": "couchbase:couchbase_server",
+    "exact": "7.2.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-32373": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.5"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-32409": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.5"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-32434": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2023-32435": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.4"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-32439": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.5.1"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-37450": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.5.2"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-38606": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2023-38831": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "rarlab:winrar",
+    "endExcluding": "6.23"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-41990": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2023-41991": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2023-41992": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2023-41993": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "oracle:graalvm",
+    "exact": "20.3.13"
+   },
+   {
+    "cpe": "oracle:graalvm",
+    "exact": "21.3.9"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-42916": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "17.1.2"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-42917": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "17.1.2"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk+",
+    "endExcluding": "2.42.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-43000": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "16.6"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-4762": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "116.0.5845.179"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "116.0.1938.76"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-4863": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "116.0.5845.187"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "102.15.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "117.0.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "115.2.1",
+    "startIncluding": "115.1.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "102.15.1"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "115.2.2",
+    "startIncluding": "115.0"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "116.0.1938.81"
+   },
+   {
+    "cpe": "microsoft:teams",
+    "endExcluding": "1.6.00.26463"
+   },
+   {
+    "cpe": "microsoft:teams",
+    "endExcluding": "1.6.00.26474"
+   },
+   {
+    "cpe": "microsoft:webp_image_extension",
+    "endExcluding": "1.0.62681.0"
+   },
+   {
+    "cpe": "webmproject:libwebp",
+    "endExcluding": "1.3.2"
+   },
+   {
+    "cpe": "bentley:seequent_leapfrog",
+    "endExcluding": "2023.2"
+   },
+   {
+    "cpe": "bandisoft:honeyview",
+    "endExcluding": "5.51"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-48788": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "fortinet:forticlient_enterprise_management_server",
+    "endExcluding": "7.0.11",
+    "startIncluding": "7.0.1"
+   },
+   {
+    "cpe": "fortinet:forticlient_enterprise_management_server",
+    "endExcluding": "7.2.3",
+    "startIncluding": "7.2.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-5217": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "webmproject:libvpx",
+    "endExcluding": "1.13.1"
+   },
+   {
+    "cpe": "microsoft:edge",
+    "exact": "116.0.1938.98"
+   },
+   {
+    "cpe": "microsoft:edge",
+    "exact": "117.0.2045.47"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "exact": "116.0.5845.229"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "exact": "117.0.5938.132"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "115.3.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "118.0.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "118.1"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "115.3.1"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "117.0.5938.132"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-6345": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "119.0.6045.199"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "119.0.2151.97"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2023-7024": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "120.0.6099.129"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-0519": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "120.0.6099.224"
+   },
+   {
+    "cpe": "couchbase:couchbase_server",
+    "endExcluding": "7.2.5"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-23222": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "17.3"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-23225": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2024-23296": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2024-27834": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "17.5"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk",
+    "endExcluding": "2.44.2"
+   },
+   {
+    "cpe": "wpewebkit:wpe_webkit",
+    "endExcluding": "2.44.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-3157": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "123.0.6312.122"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-44308": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "18.1.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-44309": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "18.1.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-4671": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "124.0.6367.201"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-4761": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "124.0.6367.207"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-4947": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "125.0.6422.60"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-5274": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "125.0.6422.112"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-7965": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "128.0.6613.84"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "128.0.2739.42"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-7971": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "128.0.6613.84"
+   },
+   {
+    "cpe": "microsoft:edge",
+    "endExcluding": "128.0.2739.42"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2024-9680": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "115.16.1"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "131.0.2"
+   },
+   {
+    "cpe": "mozilla:firefox",
+    "endExcluding": "128.3.1",
+    "startIncluding": "128.1.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "115.16.0"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "endExcluding": "128.3.1",
+    "startIncluding": "128.0.1"
+   },
+   {
+    "cpe": "mozilla:thunderbird",
+    "exact": "131.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-0411": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "7-zip:7-zip",
+    "endExcluding": "24.09"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-10585": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "140.0.7339.185"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-13223": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "142.0.7444.175"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-14174": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "143.0.7499.110",
+    "startIncluding": "143.0.7499.41"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "143.0.7499.109",
+    "startIncluding": "143.0.7499.40"
+   },
+   {
+    "cpe": "google:chrome",
+    "endIncluding": "143.0.7499.40"
+   },
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "26.2"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "143.0.3650.80"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-15556": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "notepad-plus-plus:notepad++",
+    "endExcluding": "8.8.9"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-24085": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2025-24201": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "18.3.1"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-2783": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "134.0.6998.177"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-31200": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2025-31201": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2025-31277": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "18.6"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk",
+    "endExcluding": "2.50.0"
+   },
+   {
+    "cpe": "wpewebkit:wpe_webkit",
+    "endExcluding": "2.50.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-43200": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2025-43510": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2025-43520": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2025-43529": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "26.2"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-5419": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "137.0.7151.68"
+   },
+   {
+    "cpe": "microsoft:edge_chromium",
+    "endExcluding": "137.0.3296.62"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-6218": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "rarlab:winrar",
+    "endExcluding": "7.12"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-6554": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "138.0.7204.96"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "138.0.7204.92"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-6558": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "138.0.7204.157"
+   },
+   {
+    "cpe": "apple:safari",
+    "endExcluding": "18.6"
+   },
+   {
+    "cpe": "wpewebkit:wpe_webkit",
+    "endExcluding": "2.48.5"
+   },
+   {
+    "cpe": "webkitgtk:webkitgtk",
+    "endExcluding": "2.48.5"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2025-8088": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "rarlab:winrar",
+    "endExcluding": "7.13"
+   },
+   {
+    "cpe": "dtsearch:dtsearch",
+    "endExcluding": "2023.01"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-11645": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "149.0.7827.103"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-125350": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "157.0.8103.50"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-20700": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2026-21643": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "fortinet:forticlientems",
+    "exact": "7.4.4"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-2441": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "145.0.7632.75"
+   },
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "145.0.7632.76"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-34621": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "adobe:acrobat_dc",
+    "endExcluding": "26.001.21411"
+   },
+   {
+    "cpe": "adobe:acrobat_reader_dc",
+    "endExcluding": "26.001.21411"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "24.001.30362",
+    "startIncluding": "24.0.0"
+   },
+   {
+    "cpe": "adobe:acrobat",
+    "endExcluding": "24.001.30360",
+    "startIncluding": "24.0.0"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-35616": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "fortinet:forticlientems",
+    "exact": "7.4.5"
+   },
+   {
+    "cpe": "fortinet:forticlientems",
+    "exact": "7.4.6"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-3910": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "146.0.7680.75"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-85046": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "152.0.7977.82"
+   },
+   {
+    "cpe": "google:v8",
+    "endExcluding": "15.3.48"
+   }
+  ],
+  "schema": 2
+ },
+ "CVE-2026-86950": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [],
+  "schema": 2
+ },
+ "CVE-2026-87491": {
+  "fetchedAt": "2026-12-23T07:32:17+00:00",
+  "ranges": [
+   {
+    "cpe": "google:chrome",
+    "endExcluding": "153.0.8010.36"
+   }
+  ],
+  "schema": 2
+ }
+}
