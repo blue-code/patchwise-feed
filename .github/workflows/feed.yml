@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "17 21 * * *" # 06:17 KST
   workflow_dispatch:
+    inputs:
+      allow_drop:
+        description: "취약점 수가 크게 줄어도 게시(일부러 줄였을 때만)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,12 +31,15 @@ jobs:
       - name: Unit tests for the feed builder
         run: python3 -I -m unittest discover -s tests -v
 
+      # 작업 전체가 시간 초과로 취소되기 전에 이 단계가 먼저 실패로 끝나게 한다.
       - name: Build feed
+        timeout-minutes: 100
         env:
+          ALLOW_DROP: ${{ inputs.allow_drop && '--allow-drop' || '' }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
         run: |
           mkdir -p out
-          python3 -I build_feed.py --products products.json --cache cache/nvd-cache.json --out out/feed.json --stats out/stats.json
+          python3 -I build_feed.py --products products.json --cache cache/nvd-cache.json --out out/feed.json --previous v1/feed.json --stats out/stats.json $ALLOW_DROP
 
       - name: Commit the new feed
         run: |
@@ -44,8 +52,23 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
 
+      # 받아 둔 NVD 응답은 남겨서 다음 실행이 모자란 것만 다시 묻게 한다. 피드는 건드리지 않는다.
+      - name: Keep the NVD cache when the feed fails
+        if: failure() || cancelled()
+        continue-on-error: true
+        run: |
+          python3 -I -c "import json; json.load(open('cache/nvd-cache.json', encoding='utf-8'))"
+          git config user.name "patchwise-feed-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git reset -q
+          git checkout -q -- v1
+          git add cache/nvd-cache.json
+          git commit -m "cache: NVD 응답만 저장(피드는 게시하지 않음)" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
+
       - name: Open an issue when the feed fails
-        if: failure()
+        if: failure() || cancelled()
         env:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

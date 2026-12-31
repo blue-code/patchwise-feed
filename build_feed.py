@@ -5,7 +5,9 @@
 2. Keeps KEV entries that may concern the curated Windows programs in products.json.
 3. Looks up each CVE's affected version ranges in the NVD API (cached between runs),
    because KEV itself lists no version ranges.
-4. Writes one JSON file the app downloads. Only public data goes in; nothing comes from users.
+4. Refuses to publish when a CVE could not be looked up, or when the result lost far more than the
+   published feed: an incomplete feed makes the app tell people at risk that nothing was found.
+5. Writes one JSON file the app downloads. Only public data goes in; nothing comes from users.
 
 Standard library only, so it runs on a plain GitHub Actions runner.
 """
@@ -28,7 +30,13 @@ KEV_URLS = [
 NVD_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId={cve}"
 USER_AGENT = "patchwise-feed-builder/1.0"
 CACHE_MAX_AGE_DAYS = 14
-CACHE_SCHEMA = 2  # bump when extract_ranges changes so cached ranges are rebuilt
+CACHE_SCHEMA = 3  # bump when extract_ranges changes so cached ranges are rebuilt
+# The app only checks Windows programs. NVD lists phone and Mac editions under the same product name.
+OTHER_PLATFORMS = {"android", "iphone_os", "ipados", "macos", "mac_os_x", "linux", "linux_kernel", "tizen", "windows_phone"}
+# Compared with the published feed, for products that are in both. Day to day only a few entries change.
+MAX_TOTAL_LOSS = 0.10
+MAX_PRODUCT_LOSS = 0.50
+MIN_PRODUCT_ENTRIES = 5  # below this, one corrected CVE is already half of a product
 MIN_KEV_ENTRIES = 1000  # sanity check: the real catalog has well over this many
 
 
@@ -108,7 +116,12 @@ def extract_ranges(nvd_item: dict) -> list[dict]:
                 parts = split_cpe(m.get("criteria", ""))
                 if len(parts) < 6 or parts[2] != "a":
                     continue
+                edition, platform = (parts[9:11] + ["*", "*"])[:2]
+                if platform.lower() in OTHER_PLATFORMS:
+                    continue
                 r = {"cpe": f"{parts[3]}:{parts[4]}".lower()}
+                if edition not in ("*", "-", ""):
+                    r["edition"] = edition.lower()
                 for src, dst in (("versionStartIncluding", "startIncluding"), ("versionStartExcluding", "startExcluding"),
                                  ("versionEndIncluding", "endIncluding"), ("versionEndExcluding", "endExcluding")):
                     if m.get(src):
@@ -125,18 +138,30 @@ def extract_ranges(nvd_item: dict) -> list[dict]:
     return ranges
 
 
+def matches_cpe(r: dict, cpes: set[str]) -> bool:
+    """'vendor:product' takes every edition; 'vendor:product#esr' takes only that edition's ranges."""
+    return r["cpe"] in cpes or ("edition" in r and f"{r['cpe']}#{r['edition']}" in cpes)
+
+
+def usable_cache(hit: dict | None) -> bool:
+    """Older builders also cached empty NVD replies, so an empty list only counts with the "found" mark."""
+    return bool(hit) and hit.get("schema") == CACHE_SCHEMA and bool(hit.get("ranges") or hit.get("found"))
+
+
 def nvd_ranges(cve: str, cache: dict, api_key: str | None, now: dt.datetime, fetch=http_get_json, sleep=time.sleep):
     hit = cache.get(cve)
-    if hit and hit.get("schema") == CACHE_SCHEMA:
+    if usable_cache(hit):
         fetched = dt.datetime.fromisoformat(hit["fetchedAt"])
         if now - fetched < dt.timedelta(days=CACHE_MAX_AGE_DAYS):
             return hit["ranges"], False
     headers = {"apiKey": api_key} if api_key else {}
     data = fetch(NVD_URL.format(cve=cve), headers)
-    items = data.get("vulnerabilities", [])
-    ranges = extract_ranges(items[0]["cve"]) if items else []
-    cache[cve] = {"fetchedAt": now.isoformat(), "schema": CACHE_SCHEMA, "ranges": ranges}
     sleep(0.8 if api_key else 6.5)  # NVD public rate limits
+    item = next((v["cve"] for v in data.get("vulnerabilities") or [] if v.get("cve", {}).get("id") == cve), None)
+    if item is None:
+        raise FeedError("NVD answered without this CVE")
+    ranges = extract_ranges(item)
+    cache[cve] = {"fetchedAt": now.isoformat(), "schema": CACHE_SCHEMA, "found": True, "ranges": ranges}
     return ranges, True
 
 
@@ -144,7 +169,7 @@ def build(products_doc: dict, kev: dict, cache: dict, api_key: str | None, now: 
           fetch=http_get_json, sleep=time.sleep) -> tuple[dict, dict]:
     products = products_doc["products"]
     candidates = kev_candidates(kev, products)
-    failures, fetched = [], 0
+    failures, missing, fetched = [], [], 0
     ranges_by_cve = {}
     for cve in sorted(candidates):
         try:
@@ -153,12 +178,16 @@ def build(products_doc: dict, kev: dict, cache: dict, api_key: str | None, now: 
             ranges_by_cve[cve] = ranges
         except Exception as e:
             failures.append(f"{cve}: {e}")
-            if cve in cache:  # stale cache beats nothing
+            if usable_cache(cache.get(cve)):  # stale cache beats nothing
                 ranges_by_cve[cve] = cache[cve]["ranges"]
+            else:
+                missing.append(cve)
 
     attempted = len(candidates)
     if attempted and len(failures) > max(5, attempted // 2):
         raise FeedError(f"NVD lookups failed for {len(failures)} of {attempted} CVEs: {failures[:5]}")
+    if missing:
+        raise FeedError(f"No version data for {len(missing)} of {attempted} CVEs, not even in the cache: {missing[:10]}; {failures[:5]}")
 
     out_products = []
     unresolved = 0
@@ -166,8 +195,8 @@ def build(products_doc: dict, kev: dict, cache: dict, api_key: str | None, now: 
         cpes = {c.lower().replace("\\", "") for c in p.get("cpe", [])}
         vulns = []
         for cve, entry in candidates.items():
-            affected = [{k: v for k, v in r.items() if k != "cpe"}
-                        for r in ranges_by_cve.get(cve, []) if r["cpe"] in cpes]
+            affected = [{k: v for k, v in r.items() if k not in ("cpe", "edition")}
+                        for r in ranges_by_cve.get(cve, []) if matches_cpe(r, cpes)]
             if not affected:
                 continue
             vulns.append({
@@ -244,11 +273,46 @@ def validate(feed: dict, now: dt.datetime, max_age_hours: float) -> list[str]:
     return problems
 
 
+def losses(feed: dict, previous: dict | None, allow_drop: bool = False) -> list[str]:
+    """Why this feed must not replace the published one. allow_drop accepts a smaller feed, never an empty one."""
+    def counts(f):
+        return {p["id"]: len(p["vulnerabilities"]) for p in f["products"]}
+
+    new = counts(feed)
+    if not sum(new.values()):
+        return ["no vulnerabilities at all"]
+    if allow_drop:
+        return []
+    if not previous:
+        return ["the published feed could not be read, so there is nothing to compare with"]
+
+    old = {i: n for i, n in counts(previous).items() if i in new}  # a product taken off the list is not a loss
+    problems = []
+    before, after = sum(old.values()), sum(new[i] for i in old)
+    if after < before * (1 - MAX_TOTAL_LOSS):
+        problems.append(f"vulnerabilities fell from {before} to {after}")
+    for i, n in old.items():
+        if n >= MIN_PRODUCT_ENTRIES and new[i] < n * (1 - MAX_PRODUCT_LOSS):
+            problems.append(f"{i}: vulnerabilities fell from {n} to {new[i]}")
+    return problems
+
+
+def read_feed(path: str) -> dict | None:
+    try:
+        with open(path, encoding="utf-8") as f:
+            feed = json.load(f)
+        return feed if feed.get("products") else None
+    except (OSError, ValueError, AttributeError):
+        return None
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--products", required=True)
     ap.add_argument("--cache", required=True, help="NVD range cache (JSON), read and updated")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--previous", required=True, help="the feed that is published now, to notice lost data")
+    ap.add_argument("--allow-drop", action="store_true", help="accept a much smaller feed on purpose (never an empty one)")
     ap.add_argument("--stats", help="optional stats JSON output")
     args = ap.parse_args(argv)
 
@@ -268,7 +332,7 @@ def main(argv=None) -> int:
         with open(args.cache, "w", encoding="utf-8") as f:
             json.dump(cache, f, indent=1, sort_keys=True)
 
-    problems = validate(feed, now, max_age_hours=2)
+    problems = validate(feed, now, max_age_hours=2) + losses(feed, read_feed(args.previous), args.allow_drop)
     if problems:
         print("Feed validation failed:\n- " + "\n- ".join(problems), file=sys.stderr)
         return 1
