@@ -1,9 +1,9 @@
 {
  "kevEntries": 1882,
- "candidates": 196,
- "nvdFetched": 0,
+ "candidates": 205,
+ "nvdFetched": 205,
  "nvdFailures": 0,
  "withoutVersionRanges": 32,
- "productsWithFindings": 12,
- "vulnerabilityEntries": 155
+ "productsWithFindings": 26,
+ "vulnerabilityEntries": 191
 }

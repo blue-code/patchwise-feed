@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T01:41:47Z",
+ "generatedAt": "2026-12-31T03:07:57Z",
  "kevCatalogVersion": "2026.12.30",
  "source": "CISA KEV (CC0) + NVD CPE version ranges",
  "products": [
@@ -843,12 +843,12 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "143.0.7499.110",
-       "startIncluding": "143.0.7499.41"
+       "startIncluding": "143.0.7499.41",
+       "endExcluding": "143.0.7499.110"
       },
       {
-       "endExcluding": "143.0.7499.109",
-       "startIncluding": "143.0.7499.40"
+       "startIncluding": "143.0.7499.40",
+       "endExcluding": "143.0.7499.109"
       },
       {
        "endIncluding": "143.0.7499.40"
@@ -1172,8 +1172,8 @@
        "endExcluding": "21.0"
       },
       {
-       "endExcluding": "17.0.6",
-       "startIncluding": "17.0"
+       "startIncluding": "17.0",
+       "endExcluding": "17.0.6"
       }
      ]
     },
@@ -1189,8 +1189,8 @@
        "endExcluding": "22.0"
       },
       {
-       "endExcluding": "17.0.7",
-       "startIncluding": "17.0"
+       "startIncluding": "17.0",
+       "endExcluding": "17.0.7"
       }
      ]
     },
@@ -1206,8 +1206,8 @@
        "endExcluding": "39.0.3"
       },
       {
-       "endExcluding": "38.1.1",
-       "startIncluding": "38.0"
+       "startIncluding": "38.0",
+       "endExcluding": "38.1.1"
       }
      ]
     },
@@ -1354,8 +1354,8 @@
        "endExcluding": "117.0.1"
       },
       {
-       "endExcluding": "115.2.1",
-       "startIncluding": "115.1.0"
+       "startIncluding": "115.1.0",
+       "endExcluding": "115.2.1"
       }
      ]
     },
@@ -1372,9 +1372,6 @@
       },
       {
        "endExcluding": "118.0.1"
-      },
-      {
-       "endExcluding": "118.1"
       }
      ]
     },
@@ -1393,8 +1390,8 @@
        "endExcluding": "131.0.2"
       },
       {
-       "endExcluding": "128.3.1",
-       "startIncluding": "128.1.0"
+       "startIncluding": "128.1.0",
+       "endExcluding": "128.3.1"
       }
      ]
     }
@@ -1408,7 +1405,173 @@
    ],
    "excludePatterns": [],
    "wingetId": "Mozilla.Firefox.ESR",
-   "vulnerabilities": []
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2015-4495",
+     "title": "Mozilla Firefox Security Feature Bypass Vulnerability",
+     "description": "Moxilla Firefox allows remote attackers to bypass the Same Origin Policy to read arbitrary files or gain privileges.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2022-05-25",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "38.0",
+       "endExcluding": "38.1.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2016-9079",
+     "title": "Mozilla Firefox, Firefox ESR, and Thunderbird Use-After-Free Vulnerability",
+     "description": "Mozilla Firefox, Firefox ESR, and Thunderbird contain a use-after-free vulnerability in SVG Animation, targeting Firefox and Tor browser users on Windows.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2023-06-22",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "45.5.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2019-11707",
+     "title": "Mozilla Firefox and Thunderbird Type Confusion Vulnerability",
+     "description": "Mozilla Firefox and Thunderbird contain a type confusion vulnerability that can occur when manipulating JavaScript objects due to issues in Array.pop, allowing for an exploitable crash.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2022-05-23",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "60.7.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2019-11708",
+     "title": "Mozilla Firefox and Thunderbird Sandbox Escape Vulnerability",
+     "description": "Mozilla Firefox and Thunderbird contain a sandbox escape vulnerability that could result in remote code execution.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2022-05-23",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "60.7.2"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2019-17026",
+     "title": "Mozilla Firefox And Thunderbird Type Confusion Vulnerability",
+     "description": "Mozilla Firefox and Thunderbird contain a type confusion vulnerability due to incorrect alias information in the IonMonkey JIT compiler when setting array elements.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2021-11-03",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "68.4.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2020-6819",
+     "title": "Mozilla Firefox And Thunderbird Use-After-Free Vulnerability",
+     "description": "Mozilla Firefox and Thunderbird contain a race condition vulnerability when running the nsDocShell destructor under certain conditions. The race condition creates a use-after-free vulnerability, causing unspecified impacts.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2021-11-03",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "68.6.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2020-6820",
+     "title": "Mozilla Firefox And Thunderbird Use-After-Free Vulnerability",
+     "description": "Mozilla Firefox and Thunderbird contain a race condition vulnerability when handling a ReadableStream under certain conditions. The race condition creates a use-after-free vulnerability, causing unspecified impacts.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2021-11-03",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "68.6.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2022-26485",
+     "title": "Mozilla Firefox Use-After-Free Vulnerability",
+     "description": "Mozilla Firefox contains a use-after-free vulnerability in XSLT parameter processing which can be exploited to perform arbitrary code execution.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2022-03-07",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "91.6.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2022-26486",
+     "title": "Mozilla Firefox Use-After-Free Vulnerability",
+     "description": "Mozilla Firefox contains a use-after-free vulnerability in WebGPU IPC Framework which can be exploited to perform arbitrary code execution.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2022-03-07",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "91.6.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2023-4863",
+     "title": "Google Chromium WebP Heap-Based Buffer Overflow Vulnerability",
+     "description": "Google Chromium WebP contains a heap-based buffer overflow vulnerability that allows a remote attacker to perform an out-of-bounds memory write via a crafted HTML page. This vulnerability can affect applications that use the WebP Codec.",
+     "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-09-13",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "102.15.1"
+      },
+      {
+       "startIncluding": "115.1.0",
+       "endExcluding": "115.2.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2023-5217",
+     "title": "Google Chromium libvpx Heap Buffer Overflow Vulnerability",
+     "description": "Google Chromium libvpx contains a heap buffer overflow vulnerability in vp8 encoding that allows a remote attacker to potentially exploit heap corruption via a crafted HTML page. This vulnerability could impact web browsers using libvpx, including but not limited to Google Chrome.",
+     "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-02",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "115.3.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2024-9680",
+     "title": "Mozilla Firefox Use-After-Free Vulnerability",
+     "description": "Mozilla Firefox and Firefox ESR contain a use-after-free vulnerability in Animation timelines that allows for code execution in the content process.",
+     "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2024-10-15",
+     "ransomware": true,
+     "affected": [
+      {
+       "endExcluding": "115.16.1"
+      },
+      {
+       "startIncluding": "128.1.0",
+       "endExcluding": "128.3.1"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "mozilla-thunderbird",
@@ -1561,8 +1724,8 @@
        "endExcluding": "102.15.1"
       },
       {
-       "endExcluding": "115.2.2",
-       "startIncluding": "115.0"
+       "startIncluding": "115.0",
+       "endExcluding": "115.2.2"
       }
      ]
     },
@@ -1591,8 +1754,8 @@
        "endExcluding": "115.16.0"
       },
       {
-       "endExcluding": "128.3.1",
-       "startIncluding": "128.0.1"
+       "startIncluding": "128.0.1",
+       "endExcluding": "128.3.1"
       },
       {
        "exact": "131.0"
@@ -1607,7 +1770,9 @@
    "displayNamePatterns": [
     "^7-Zip\\b"
    ],
-   "excludePatterns": [],
+   "excludePatterns": [
+    "^7-Zip ZS\\b"
+   ],
    "wingetId": "7zip.7zip",
    "vulnerabilities": [
     {
@@ -1756,16 +1921,16 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "7.1.1",
-       "startIncluding": "7.0"
+       "startIncluding": "7.0",
+       "endExcluding": "7.1.1"
       },
       {
-       "endExcluding": "8.1.3",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.1.3"
       },
       {
-       "endExcluding": "9.1",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.1"
       }
      ]
     },
@@ -1778,12 +1943,12 @@
      "ransomware": false,
      "affected": [
       {
-       "endIncluding": "9.1.2",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endIncluding": "9.1.2"
       },
       {
-       "endIncluding": "9.1.2",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endIncluding": "9.1.2"
       }
      ]
     },
@@ -1796,28 +1961,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "7.1.4",
-       "startIncluding": "7.0"
+       "startIncluding": "7.0",
+       "endExcluding": "7.1.4"
       },
       {
-       "endExcluding": "8.1.7",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.1.7"
       },
       {
-       "endExcluding": "9.2",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.2"
       },
       {
-       "endExcluding": "7.1.4",
-       "startIncluding": "7.0"
+       "startIncluding": "7.0",
+       "endExcluding": "7.1.4"
       },
       {
-       "endExcluding": "8.1.7",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.1.7"
       },
       {
-       "endExcluding": "9.2",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.2"
       }
      ]
     },
@@ -1830,16 +1995,16 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "7.1.4",
-       "startIncluding": "7.0"
+       "startIncluding": "7.0",
+       "endExcluding": "7.1.4"
       },
       {
-       "endExcluding": "8.2",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2"
       },
       {
-       "endExcluding": "9.3",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.3"
       }
      ]
     },
@@ -1852,20 +2017,20 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "8.2",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2"
       },
       {
-       "endExcluding": "9.3",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.3"
       },
       {
-       "endExcluding": "8.2",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2"
       },
       {
-       "endExcluding": "9.3",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.3"
       }
      ]
     },
@@ -1878,20 +2043,20 @@
      "ransomware": true,
      "affected": [
       {
-       "endExcluding": "8.2.1",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2.1"
       },
       {
-       "endExcluding": "9.3.1",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.3.1"
       },
       {
-       "endExcluding": "8.2.1",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2.1"
       },
       {
-       "endExcluding": "9.3.1",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.3.1"
       }
      ]
     },
@@ -1904,20 +2069,20 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "8.2.5",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2.5"
       },
       {
-       "endExcluding": "9.4",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.4"
       },
       {
-       "endExcluding": "8.2.5",
-       "startIncluding": "8.0"
+       "startIncluding": "8.0",
+       "endExcluding": "8.2.5"
       },
       {
-       "endExcluding": "9.4",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.4"
       }
      ]
     },
@@ -1936,8 +2101,8 @@
        "endIncluding": "10.1.1"
       },
       {
-       "endIncluding": "9.4.6",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endIncluding": "9.4.6"
       }
      ]
     },
@@ -1950,28 +2115,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "9.5.4",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.4"
       },
       {
-       "endExcluding": "10.1.6",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.6"
       },
       {
-       "endExcluding": "11.0.02",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.02"
       },
       {
-       "endExcluding": "10.1.6",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.6"
       },
       {
-       "endExcluding": "11.0.02",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.02"
       },
       {
-       "endExcluding": "9.5.4",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.4"
       }
      ]
     },
@@ -1984,28 +2149,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "9.5.4",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.4"
       },
       {
-       "endExcluding": "10.1.6",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.6"
       },
       {
-       "endExcluding": "11.0.02",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.02"
       },
       {
-       "endExcluding": "10.1.6",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.6"
       },
       {
-       "endExcluding": "11.0.02",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.02"
       },
       {
-       "endExcluding": "9.5.4",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.4"
       }
      ]
     },
@@ -2018,28 +2183,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "9.5.5",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.5"
       },
       {
-       "endExcluding": "10.1.7",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.7"
       },
       {
-       "endExcluding": "11.0.03",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.03"
       },
       {
-       "endExcluding": "9.5.5",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.5"
       },
       {
-       "endExcluding": "10.1.7",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.7"
       },
       {
-       "endExcluding": "11.0.03",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.03"
       }
      ]
     },
@@ -2052,28 +2217,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "9.5.5",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.5"
       },
       {
-       "endExcluding": "10.1.7",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.7"
       },
       {
-       "endExcluding": "11.0.03",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.03"
       },
       {
-       "endExcluding": "9.5.5",
-       "startIncluding": "9.0"
+       "startIncluding": "9.0",
+       "endExcluding": "9.5.5"
       },
       {
-       "endExcluding": "10.1.7",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.7"
       },
       {
-       "endExcluding": "11.0.03",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.03"
       }
      ]
     },
@@ -2086,12 +2251,12 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "10.1.9",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.9"
       },
       {
-       "endExcluding": "11.0.6",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.6"
       }
      ]
     },
@@ -2104,20 +2269,20 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "10.1.11",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.11"
       },
       {
-       "endExcluding": "11.0.08",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.08"
       },
       {
-       "endExcluding": "10.1.11",
-       "startIncluding": "10.0"
+       "startIncluding": "10.0",
+       "endExcluding": "10.1.11"
       },
       {
-       "endExcluding": "11.0.08",
-       "startIncluding": "11.0"
+       "startIncluding": "11.0",
+       "endExcluding": "11.0.08"
       }
      ]
     },
@@ -2130,28 +2295,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endIncluding": "15.006.30417",
-       "startIncluding": "15.006.30060"
+       "startIncluding": "15.006.30060",
+       "endIncluding": "15.006.30417"
       },
       {
-       "endIncluding": "18.011.20038",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "18.011.20038"
       },
       {
-       "endIncluding": "17.011.30079",
-       "startIncluding": "17.011.30059"
+       "startIncluding": "17.011.30059",
+       "endIncluding": "17.011.30079"
       },
       {
-       "endIncluding": "15.006.30417",
-       "startIncluding": "15.006.30060"
+       "startIncluding": "15.006.30060",
+       "endIncluding": "15.006.30417"
       },
       {
-       "endIncluding": "18.011.20038",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "18.011.20038"
       },
       {
-       "endIncluding": "17.011.30079",
-       "startIncluding": "17.011.30059"
+       "startIncluding": "17.011.30059",
+       "endIncluding": "17.011.30079"
       }
      ]
     },
@@ -2164,31 +2329,31 @@
      "ransomware": false,
      "affected": [
       {
-       "endIncluding": "15.006.30523",
-       "startIncluding": "15.006.30060"
+       "startIncluding": "15.006.30060",
+       "endIncluding": "15.006.30523"
       },
       {
-       "endIncluding": "20.009.20074",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "20.009.20074"
       },
       {
-       "endIncluding": "17.011.30171",
-       "startIncluding": "17.011.30059"
+       "startIncluding": "17.011.30059",
+       "endIncluding": "17.011.30171"
       },
       {
        "exact": "20.001.30002"
       },
       {
-       "endIncluding": "15.006.30523",
-       "startIncluding": "15.006.30060"
+       "startIncluding": "15.006.30060",
+       "endIncluding": "15.006.30523"
       },
       {
-       "endIncluding": "20.009.20074",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "20.009.20074"
       },
       {
-       "endIncluding": "17.011.30171",
-       "startIncluding": "17.011.30059"
+       "startIncluding": "17.011.30059",
+       "endIncluding": "17.011.30171"
       },
       {
        "exact": "20.001.30002"
@@ -2204,23 +2369,23 @@
      "ransomware": false,
      "affected": [
       {
-       "endIncluding": "17.011.30188",
-       "startIncluding": "17.0"
+       "startIncluding": "17.0",
+       "endIncluding": "17.011.30188"
       },
       {
-       "endIncluding": "20.001.30018",
-       "startIncluding": "20.0"
+       "startIncluding": "20.0",
+       "endIncluding": "20.001.30018"
       },
       {
        "endIncluding": "20.013.20074"
       },
       {
-       "endIncluding": "17.011.30188",
-       "startIncluding": "17.0"
+       "startIncluding": "17.0",
+       "endIncluding": "17.011.30188"
       },
       {
-       "endIncluding": "20.001.300183",
-       "startIncluding": "20.0"
+       "startIncluding": "20.0",
+       "endIncluding": "20.001.300183"
       },
       {
        "endIncluding": "20.013.20074"
@@ -2236,36 +2401,36 @@
      "ransomware": false,
      "affected": [
       {
-       "endIncluding": "21.001.20150",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "21.001.20150"
       },
       {
-       "endIncluding": "21.001.20150",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "21.001.20150"
       },
       {
-       "endIncluding": "17.011.30194",
-       "startIncluding": "17.011.30059"
+       "startIncluding": "17.011.30059",
+       "endIncluding": "17.011.30194"
       },
       {
-       "endIncluding": "20.001.30020",
-       "startIncluding": "20.001.30005"
+       "startIncluding": "20.001.30005",
+       "endIncluding": "20.001.30020"
       },
       {
-       "endIncluding": "17.011.30194",
-       "startIncluding": "17.011.30059"
+       "startIncluding": "17.011.30059",
+       "endIncluding": "17.011.30194"
       },
       {
-       "endIncluding": "20.001.30020",
-       "startIncluding": "20.001.30005"
+       "startIncluding": "20.001.30005",
+       "endIncluding": "20.001.30020"
       },
       {
-       "endIncluding": "21.001.20149",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "21.001.20149"
       },
       {
-       "endIncluding": "21.001.20149",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "21.001.20149"
       }
      ]
     },
@@ -2278,28 +2443,28 @@
      "ransomware": false,
      "affected": [
       {
-       "endIncluding": "22.003.20282",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "22.003.20282"
       },
       {
-       "endIncluding": "22.003.20282",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "22.003.20282"
       },
       {
-       "endIncluding": "22.003.20281",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "22.003.20281"
       },
       {
-       "endIncluding": "22.003.20281",
-       "startIncluding": "15.008.20082"
+       "startIncluding": "15.008.20082",
+       "endIncluding": "22.003.20281"
       },
       {
-       "endIncluding": "20.005.30418",
-       "startIncluding": "20.001.30005"
+       "startIncluding": "20.001.30005",
+       "endIncluding": "20.005.30418"
       },
       {
-       "endIncluding": "20.005.30418",
-       "startIncluding": "20.001.30005"
+       "startIncluding": "20.001.30005",
+       "endIncluding": "20.005.30418"
       }
      ]
     },
@@ -2312,20 +2477,20 @@
      "ransomware": false,
      "affected": [
       {
-       "endExcluding": "20.005.30524",
-       "startIncluding": "20.001.3005"
+       "startIncluding": "20.001.3005",
+       "endExcluding": "20.005.30524"
       },
       {
-       "endExcluding": "23.006.20320",
-       "startIncluding": "15.007.20033"
+       "startIncluding": "15.007.20033",
+       "endExcluding": "23.006.20320"
       },
       {
-       "endExcluding": "20.005.30524",
-       "startIncluding": "20.001.3005"
+       "startIncluding": "20.001.3005",
+       "endExcluding": "20.005.30524"
       },
       {
-       "endExcluding": "23.006.20320",
-       "startIncluding": "15.007.20033"
+       "startIncluding": "15.007.20033",
+       "endExcluding": "23.006.20320"
       }
      ]
     },
@@ -2344,12 +2509,12 @@
        "endExcluding": "26.001.21411"
       },
       {
-       "endExcluding": "24.001.30362",
-       "startIncluding": "24.0.0"
+       "startIncluding": "24.0.0",
+       "endExcluding": "24.001.30362"
       },
       {
-       "endExcluding": "24.001.30360",
-       "startIncluding": "24.0.0"
+       "startIncluding": "24.0.0",
+       "endExcluding": "24.001.30360"
       }
      ]
     }
@@ -2742,6 +2907,570 @@
    "excludePatterns": [],
    "wingetId": "PuTTY.PuTTY",
    "vulnerabilities": []
+  },
+  {
+   "id": "plex-media-server",
+   "name": "Plex Media Server",
+   "displayNamePatterns": [
+    "^Plex Media Server\\b"
+   ],
+   "excludePatterns": [],
+   "wingetId": "Plex.PlexMediaServer",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2020-5741",
+     "title": "Plex Media Server Remote Code Execution Vulnerability",
+     "description": "Plex Media Server contains a remote code execution vulnerability that allows an attacker with access to the server administrator's Plex account to upload a malicious file via the Camera Upload feature and have the media server execute it.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2023-03-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "1.19.3"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-96652",
+     "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+     "description": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's chosen destination. This vulnerability can be chained with CVE-2026-96654, CVE-2026-96655, and CVE-2026-96656.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-20",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "1.43.3.10861"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-96654",
+     "title": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
+     "description": "Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96655, and CVE-2026-96656.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-20",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "1.43.3.10861"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-96655",
+     "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
+     "description": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability that could allow an authenticated user to request arbitrary internal or external addresses via the '/video/:/transcode/universal' path parameter. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96656.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-20",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "1.43.3.10861"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-96656",
+     "title": "Plex Media Server External Control of File Name or Path Vulnerability",
+     "description": "Plex Media Server contains an external control of file name or path vulnerability which can allow an admin user to write arbitrary files that may be executed on load. This vulnerability can be chained with CVE-2026-96652, CVE-2026-96654, and CVE-2026-96655.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-20",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "1.43.3.10861"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wps-office",
+   "name": "WPS Office",
+   "displayNamePatterns": [
+    "^WPS Office( \\(|$)"
+   ],
+   "excludePatterns": [],
+   "wingetId": "Kingsoft.WPSOffice",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2024-7262",
+     "title": "Kingsoft WPS Office Path Traversal Vulnerability",
+     "description": "Kingsoft WPS Office contains a path traversal vulnerability in promecefpluginhost.exe on Windows that allows an attacker to load an arbitrary Windows library.",
+     "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2024-09-03",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "12.2.0.13110",
+       "endExcluding": "12.2.0.16412"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honeyview",
+   "name": "Honeyview",
+   "displayNamePatterns": [
+    "^Honeyview\\b",
+    "^꿀뷰"
+   ],
+   "excludePatterns": [],
+   "wingetId": "Bandisoft.Honeyview",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-4863",
+     "title": "Google Chromium WebP Heap-Based Buffer Overflow Vulnerability",
+     "description": "Google Chromium WebP contains a heap-based buffer overflow vulnerability that allows a remote attacker to perform an out-of-bounds memory write via a crafted HTML page. This vulnerability can affect applications that use the WebP Codec.",
+     "requiredAction": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-09-13",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "5.51"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "displayNamePatterns": [
+    "^Node\\.js$"
+   ],
+   "excludePatterns": [],
+   "wingetId": null,
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "18.0.0",
+       "endExcluding": "18.18.2"
+      },
+      {
+       "startIncluding": "20.0.0",
+       "endExcluding": "20.8.1"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "22.23.4"
+      },
+      {
+       "startIncluding": "23.0.0",
+       "endExcluding": "24.22.1"
+      },
+      {
+       "startIncluding": "25.0.0",
+       "endExcluding": "26.12.1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "docker-desktop",
+   "name": "Docker Desktop",
+   "displayNamePatterns": [
+    "^Docker Desktop$"
+   ],
+   "excludePatterns": [],
+   "wingetId": null,
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2019-15752",
+     "title": "Docker Desktop Community Edition Privilege Escalation Vulnerability",
+     "description": "Docker Desktop Community Edition contains a vulnerability that may allow local users to escalate privileges by placing a trojan horse docker-credential-wincred.exe file in %PROGRAMDATA%\\DockerDesktop\\version-bin\\.",
+     "requiredAction": "Apply updates per vendor instructions.",
+     "dateAdded": "2021-11-03",
+     "ransomware": false,
+     "affected": [
+      {
+       "endExcluding": "2.1.0.1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotnet-desktop-runtime-8",
+   "name": ".NET Desktop Runtime 8",
+   "displayNamePatterns": [
+    "^Microsoft Windows Desktop Runtime( -)? 8\\."
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.DesktopRuntime.8",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "8.0.0",
+       "endExcluding": "8.0.33"
+      },
+      {
+       "startIncluding": "9.0.0",
+       "endExcluding": "9.0.22"
+      },
+      {
+       "startIncluding": "10.0.0",
+       "endExcluding": "10.0.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotnet-desktop-runtime-9",
+   "name": ".NET Desktop Runtime 9",
+   "displayNamePatterns": [
+    "^Microsoft Windows Desktop Runtime( -)? 9\\."
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.DesktopRuntime.9",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "8.0.0",
+       "endExcluding": "8.0.33"
+      },
+      {
+       "startIncluding": "9.0.0",
+       "endExcluding": "9.0.22"
+      },
+      {
+       "startIncluding": "10.0.0",
+       "endExcluding": "10.0.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotnet-desktop-runtime-10",
+   "name": ".NET Desktop Runtime 10",
+   "displayNamePatterns": [
+    "^Microsoft Windows Desktop Runtime( -)? 10\\."
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.DesktopRuntime.10",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "8.0.0",
+       "endExcluding": "8.0.33"
+      },
+      {
+       "startIncluding": "9.0.0",
+       "endExcluding": "9.0.22"
+      },
+      {
+       "startIncluding": "10.0.0",
+       "endExcluding": "10.0.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotnet-runtime-8",
+   "name": ".NET Runtime 8",
+   "displayNamePatterns": [
+    "^Microsoft \\.NET Runtime( -)? 8\\."
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.Runtime.8",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "8.0.0",
+       "endExcluding": "8.0.33"
+      },
+      {
+       "startIncluding": "9.0.0",
+       "endExcluding": "9.0.22"
+      },
+      {
+       "startIncluding": "10.0.0",
+       "endExcluding": "10.0.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotnet-runtime-9",
+   "name": ".NET Runtime 9",
+   "displayNamePatterns": [
+    "^Microsoft \\.NET Runtime( -)? 9\\."
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.Runtime.9",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "8.0.0",
+       "endExcluding": "8.0.33"
+      },
+      {
+       "startIncluding": "9.0.0",
+       "endExcluding": "9.0.22"
+      },
+      {
+       "startIncluding": "10.0.0",
+       "endExcluding": "10.0.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotnet-runtime-10",
+   "name": ".NET Runtime 10",
+   "displayNamePatterns": [
+    "^Microsoft \\.NET Runtime( -)? 10\\."
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.Runtime.10",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    },
+    {
+     "cve": "CVE-2026-111497",
+     "title": "Google Brotli Unchecked Return Value Vulnerability",
+     "description": "Google Brotli contains an unchecked return value vulnerability that allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream.",
+     "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+     "dateAdded": "2026-10-27",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "8.0.0",
+       "endExcluding": "8.0.33"
+      },
+      {
+       "startIncluding": "9.0.0",
+       "endExcluding": "9.0.22"
+      },
+      {
+       "startIncluding": "10.0.0",
+       "endExcluding": "10.0.14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aspnetcore-6",
+   "name": "ASP.NET Core Runtime 6",
+   "displayNamePatterns": [
+    "^Microsoft ASP\\.NET Core 6\\.\\d.* - Shared Framework\\b"
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.AspNetCore.6",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aspnetcore-7",
+   "name": "ASP.NET Core Runtime 7",
+   "displayNamePatterns": [
+    "^Microsoft ASP\\.NET Core 7\\.\\d.* - Shared Framework\\b"
+   ],
+   "excludePatterns": [],
+   "wingetId": "Microsoft.DotNet.AspNetCore.7",
+   "vulnerabilities": [
+    {
+     "cve": "CVE-2023-44487",
+     "title": "HTTP/2 Rapid Reset Attack Vulnerability",
+     "description": "HTTP/2 contains a rapid reset vulnerability that allows for a distributed denial-of-service attack (DDoS).",
+     "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+     "dateAdded": "2023-10-10",
+     "ransomware": false,
+     "affected": [
+      {
+       "startIncluding": "6.0.0",
+       "endExcluding": "6.0.23"
+      },
+      {
+       "startIncluding": "7.0.0",
+       "endExcluding": "7.0.12"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
