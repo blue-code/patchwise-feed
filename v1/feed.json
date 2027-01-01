@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T03:07:57Z",
- "kevCatalogVersion": "2026.12.30",
+ "generatedAt": "2027-01-01T01:53:47Z",
+ "kevCatalogVersion": "2026.12.31",
  "source": "CISA KEV (CC0) + NVD CPE version ranges",
  "products": [
   {
@@ -843,12 +843,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "143.0.7499.41",
-       "endExcluding": "143.0.7499.110"
+       "endExcluding": "143.0.7499.110",
+       "startIncluding": "143.0.7499.41"
       },
       {
-       "startIncluding": "143.0.7499.40",
-       "endExcluding": "143.0.7499.109"
+       "endExcluding": "143.0.7499.109",
+       "startIncluding": "143.0.7499.40"
       },
       {
        "endIncluding": "143.0.7499.40"
@@ -1172,8 +1172,8 @@
        "endExcluding": "21.0"
       },
       {
-       "startIncluding": "17.0",
-       "endExcluding": "17.0.6"
+       "endExcluding": "17.0.6",
+       "startIncluding": "17.0"
       }
      ]
     },
@@ -1189,8 +1189,8 @@
        "endExcluding": "22.0"
       },
       {
-       "startIncluding": "17.0",
-       "endExcluding": "17.0.7"
+       "endExcluding": "17.0.7",
+       "startIncluding": "17.0"
       }
      ]
     },
@@ -1206,8 +1206,8 @@
        "endExcluding": "39.0.3"
       },
       {
-       "startIncluding": "38.0",
-       "endExcluding": "38.1.1"
+       "endExcluding": "38.1.1",
+       "startIncluding": "38.0"
       }
      ]
     },
@@ -1354,8 +1354,8 @@
        "endExcluding": "117.0.1"
       },
       {
-       "startIncluding": "115.1.0",
-       "endExcluding": "115.2.1"
+       "endExcluding": "115.2.1",
+       "startIncluding": "115.1.0"
       }
      ]
     },
@@ -1390,8 +1390,8 @@
        "endExcluding": "131.0.2"
       },
       {
-       "startIncluding": "128.1.0",
-       "endExcluding": "128.3.1"
+       "endExcluding": "128.3.1",
+       "startIncluding": "128.1.0"
       }
      ]
     }
@@ -1415,8 +1415,8 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "38.0",
-       "endExcluding": "38.1.1"
+       "endExcluding": "38.1.1",
+       "startIncluding": "38.0"
       }
      ]
     },
@@ -1536,8 +1536,8 @@
        "endExcluding": "102.15.1"
       },
       {
-       "startIncluding": "115.1.0",
-       "endExcluding": "115.2.1"
+       "endExcluding": "115.2.1",
+       "startIncluding": "115.1.0"
       }
      ]
     },
@@ -1566,8 +1566,8 @@
        "endExcluding": "115.16.1"
       },
       {
-       "startIncluding": "128.1.0",
-       "endExcluding": "128.3.1"
+       "endExcluding": "128.3.1",
+       "startIncluding": "128.1.0"
       }
      ]
     }
@@ -1724,8 +1724,8 @@
        "endExcluding": "102.15.1"
       },
       {
-       "startIncluding": "115.0",
-       "endExcluding": "115.2.2"
+       "endExcluding": "115.2.2",
+       "startIncluding": "115.0"
       }
      ]
     },
@@ -1754,8 +1754,8 @@
        "endExcluding": "115.16.0"
       },
       {
-       "startIncluding": "128.0.1",
-       "endExcluding": "128.3.1"
+       "endExcluding": "128.3.1",
+       "startIncluding": "128.0.1"
       },
       {
        "exact": "131.0"
@@ -1921,16 +1921,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "7.0",
-       "endExcluding": "7.1.1"
+       "endExcluding": "7.1.1",
+       "startIncluding": "7.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.1.3"
+       "endExcluding": "8.1.3",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.1"
+       "endExcluding": "9.1",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -1943,12 +1943,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "9.0",
-       "endIncluding": "9.1.2"
+       "endIncluding": "9.1.2",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "9.0",
-       "endIncluding": "9.1.2"
+       "endIncluding": "9.1.2",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -1961,28 +1961,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "7.0",
-       "endExcluding": "7.1.4"
+       "endExcluding": "7.1.4",
+       "startIncluding": "7.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.1.7"
+       "endExcluding": "8.1.7",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.2"
+       "endExcluding": "9.2",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "7.0",
-       "endExcluding": "7.1.4"
+       "endExcluding": "7.1.4",
+       "startIncluding": "7.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.1.7"
+       "endExcluding": "8.1.7",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.2"
+       "endExcluding": "9.2",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -1995,16 +1995,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "7.0",
-       "endExcluding": "7.1.4"
+       "endExcluding": "7.1.4",
+       "startIncluding": "7.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2"
+       "endExcluding": "8.2",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.3"
+       "endExcluding": "9.3",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2017,20 +2017,20 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2"
+       "endExcluding": "8.2",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.3"
+       "endExcluding": "9.3",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2"
+       "endExcluding": "8.2",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.3"
+       "endExcluding": "9.3",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2043,20 +2043,20 @@
      "ransomware": true,
      "affected": [
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2.1"
+       "endExcluding": "8.2.1",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.3.1"
+       "endExcluding": "9.3.1",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2.1"
+       "endExcluding": "8.2.1",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.3.1"
+       "endExcluding": "9.3.1",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2069,20 +2069,20 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2.5"
+       "endExcluding": "8.2.5",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.4"
+       "endExcluding": "9.4",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "8.0",
-       "endExcluding": "8.2.5"
+       "endExcluding": "8.2.5",
+       "startIncluding": "8.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.4"
+       "endExcluding": "9.4",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2101,8 +2101,8 @@
        "endIncluding": "10.1.1"
       },
       {
-       "startIncluding": "9.0",
-       "endIncluding": "9.4.6"
+       "endIncluding": "9.4.6",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2115,28 +2115,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.4"
+       "endExcluding": "9.5.4",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.6"
+       "endExcluding": "10.1.6",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.02"
+       "endExcluding": "11.0.02",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.6"
+       "endExcluding": "10.1.6",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.02"
+       "endExcluding": "11.0.02",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.4"
+       "endExcluding": "9.5.4",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2149,28 +2149,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.4"
+       "endExcluding": "9.5.4",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.6"
+       "endExcluding": "10.1.6",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.02"
+       "endExcluding": "11.0.02",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.6"
+       "endExcluding": "10.1.6",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.02"
+       "endExcluding": "11.0.02",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.4"
+       "endExcluding": "9.5.4",
+       "startIncluding": "9.0"
       }
      ]
     },
@@ -2183,28 +2183,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.5"
+       "endExcluding": "9.5.5",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.7"
+       "endExcluding": "10.1.7",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.03"
+       "endExcluding": "11.0.03",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.5"
+       "endExcluding": "9.5.5",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.7"
+       "endExcluding": "10.1.7",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.03"
+       "endExcluding": "11.0.03",
+       "startIncluding": "11.0"
       }
      ]
     },
@@ -2217,28 +2217,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.5"
+       "endExcluding": "9.5.5",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.7"
+       "endExcluding": "10.1.7",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.03"
+       "endExcluding": "11.0.03",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "9.0",
-       "endExcluding": "9.5.5"
+       "endExcluding": "9.5.5",
+       "startIncluding": "9.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.7"
+       "endExcluding": "10.1.7",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.03"
+       "endExcluding": "11.0.03",
+       "startIncluding": "11.0"
       }
      ]
     },
@@ -2251,12 +2251,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.9"
+       "endExcluding": "10.1.9",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.6"
+       "endExcluding": "11.0.6",
+       "startIncluding": "11.0"
       }
      ]
     },
@@ -2269,20 +2269,20 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.11"
+       "endExcluding": "10.1.11",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.08"
+       "endExcluding": "11.0.08",
+       "startIncluding": "11.0"
       },
       {
-       "startIncluding": "10.0",
-       "endExcluding": "10.1.11"
+       "endExcluding": "10.1.11",
+       "startIncluding": "10.0"
       },
       {
-       "startIncluding": "11.0",
-       "endExcluding": "11.0.08"
+       "endExcluding": "11.0.08",
+       "startIncluding": "11.0"
       }
      ]
     },
@@ -2295,28 +2295,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "15.006.30060",
-       "endIncluding": "15.006.30417"
+       "endIncluding": "15.006.30417",
+       "startIncluding": "15.006.30060"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "18.011.20038"
+       "endIncluding": "18.011.20038",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "17.011.30059",
-       "endIncluding": "17.011.30079"
+       "endIncluding": "17.011.30079",
+       "startIncluding": "17.011.30059"
       },
       {
-       "startIncluding": "15.006.30060",
-       "endIncluding": "15.006.30417"
+       "endIncluding": "15.006.30417",
+       "startIncluding": "15.006.30060"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "18.011.20038"
+       "endIncluding": "18.011.20038",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "17.011.30059",
-       "endIncluding": "17.011.30079"
+       "endIncluding": "17.011.30079",
+       "startIncluding": "17.011.30059"
       }
      ]
     },
@@ -2329,31 +2329,31 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "15.006.30060",
-       "endIncluding": "15.006.30523"
+       "endIncluding": "15.006.30523",
+       "startIncluding": "15.006.30060"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "20.009.20074"
+       "endIncluding": "20.009.20074",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "17.011.30059",
-       "endIncluding": "17.011.30171"
+       "endIncluding": "17.011.30171",
+       "startIncluding": "17.011.30059"
       },
       {
        "exact": "20.001.30002"
       },
       {
-       "startIncluding": "15.006.30060",
-       "endIncluding": "15.006.30523"
+       "endIncluding": "15.006.30523",
+       "startIncluding": "15.006.30060"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "20.009.20074"
+       "endIncluding": "20.009.20074",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "17.011.30059",
-       "endIncluding": "17.011.30171"
+       "endIncluding": "17.011.30171",
+       "startIncluding": "17.011.30059"
       },
       {
        "exact": "20.001.30002"
@@ -2369,23 +2369,23 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "17.0",
-       "endIncluding": "17.011.30188"
+       "endIncluding": "17.011.30188",
+       "startIncluding": "17.0"
       },
       {
-       "startIncluding": "20.0",
-       "endIncluding": "20.001.30018"
+       "endIncluding": "20.001.30018",
+       "startIncluding": "20.0"
       },
       {
        "endIncluding": "20.013.20074"
       },
       {
-       "startIncluding": "17.0",
-       "endIncluding": "17.011.30188"
+       "endIncluding": "17.011.30188",
+       "startIncluding": "17.0"
       },
       {
-       "startIncluding": "20.0",
-       "endIncluding": "20.001.300183"
+       "endIncluding": "20.001.300183",
+       "startIncluding": "20.0"
       },
       {
        "endIncluding": "20.013.20074"
@@ -2401,36 +2401,36 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "21.001.20150"
+       "endIncluding": "21.001.20150",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "21.001.20150"
+       "endIncluding": "21.001.20150",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "17.011.30059",
-       "endIncluding": "17.011.30194"
+       "endIncluding": "17.011.30194",
+       "startIncluding": "17.011.30059"
       },
       {
-       "startIncluding": "20.001.30005",
-       "endIncluding": "20.001.30020"
+       "endIncluding": "20.001.30020",
+       "startIncluding": "20.001.30005"
       },
       {
-       "startIncluding": "17.011.30059",
-       "endIncluding": "17.011.30194"
+       "endIncluding": "17.011.30194",
+       "startIncluding": "17.011.30059"
       },
       {
-       "startIncluding": "20.001.30005",
-       "endIncluding": "20.001.30020"
+       "endIncluding": "20.001.30020",
+       "startIncluding": "20.001.30005"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "21.001.20149"
+       "endIncluding": "21.001.20149",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "21.001.20149"
+       "endIncluding": "21.001.20149",
+       "startIncluding": "15.008.20082"
       }
      ]
     },
@@ -2443,28 +2443,28 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "22.003.20282"
+       "endIncluding": "22.003.20282",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "22.003.20282"
+       "endIncluding": "22.003.20282",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "22.003.20281"
+       "endIncluding": "22.003.20281",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "15.008.20082",
-       "endIncluding": "22.003.20281"
+       "endIncluding": "22.003.20281",
+       "startIncluding": "15.008.20082"
       },
       {
-       "startIncluding": "20.001.30005",
-       "endIncluding": "20.005.30418"
+       "endIncluding": "20.005.30418",
+       "startIncluding": "20.001.30005"
       },
       {
-       "startIncluding": "20.001.30005",
-       "endIncluding": "20.005.30418"
+       "endIncluding": "20.005.30418",
+       "startIncluding": "20.001.30005"
       }
      ]
     },
@@ -2477,20 +2477,20 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "20.001.3005",
-       "endExcluding": "20.005.30524"
+       "endExcluding": "20.005.30524",
+       "startIncluding": "20.001.3005"
       },
       {
-       "startIncluding": "15.007.20033",
-       "endExcluding": "23.006.20320"
+       "endExcluding": "23.006.20320",
+       "startIncluding": "15.007.20033"
       },
       {
-       "startIncluding": "20.001.3005",
-       "endExcluding": "20.005.30524"
+       "endExcluding": "20.005.30524",
+       "startIncluding": "20.001.3005"
       },
       {
-       "startIncluding": "15.007.20033",
-       "endExcluding": "23.006.20320"
+       "endExcluding": "23.006.20320",
+       "startIncluding": "15.007.20033"
       }
      ]
     },
@@ -2509,12 +2509,12 @@
        "endExcluding": "26.001.21411"
       },
       {
-       "startIncluding": "24.0.0",
-       "endExcluding": "24.001.30362"
+       "endExcluding": "24.001.30362",
+       "startIncluding": "24.0.0"
       },
       {
-       "startIncluding": "24.0.0",
-       "endExcluding": "24.001.30360"
+       "endExcluding": "24.001.30360",
+       "startIncluding": "24.0.0"
       }
      ]
     }
@@ -3002,8 +3002,8 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "12.2.0.13110",
-       "endExcluding": "12.2.0.16412"
+       "endExcluding": "12.2.0.16412",
+       "startIncluding": "12.2.0.13110"
       }
      ]
     }
@@ -3052,12 +3052,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "18.0.0",
-       "endExcluding": "18.18.2"
+       "endExcluding": "18.18.2",
+       "startIncluding": "18.0.0"
       },
       {
-       "startIncluding": "20.0.0",
-       "endExcluding": "20.8.1"
+       "endExcluding": "20.8.1",
+       "startIncluding": "20.0.0"
       }
      ]
     },
@@ -3073,12 +3073,12 @@
        "endExcluding": "22.23.4"
       },
       {
-       "startIncluding": "23.0.0",
-       "endExcluding": "24.22.1"
+       "endExcluding": "24.22.1",
+       "startIncluding": "23.0.0"
       },
       {
-       "startIncluding": "25.0.0",
-       "endExcluding": "26.12.1"
+       "endExcluding": "26.12.1",
+       "startIncluding": "25.0.0"
       }
      ]
     }
@@ -3126,12 +3126,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     },
@@ -3144,16 +3144,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0.0",
-       "endExcluding": "8.0.33"
+       "endExcluding": "8.0.33",
+       "startIncluding": "8.0.0"
       },
       {
-       "startIncluding": "9.0.0",
-       "endExcluding": "9.0.22"
+       "endExcluding": "9.0.22",
+       "startIncluding": "9.0.0"
       },
       {
-       "startIncluding": "10.0.0",
-       "endExcluding": "10.0.14"
+       "endExcluding": "10.0.14",
+       "startIncluding": "10.0.0"
       }
      ]
     }
@@ -3177,12 +3177,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     },
@@ -3195,16 +3195,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0.0",
-       "endExcluding": "8.0.33"
+       "endExcluding": "8.0.33",
+       "startIncluding": "8.0.0"
       },
       {
-       "startIncluding": "9.0.0",
-       "endExcluding": "9.0.22"
+       "endExcluding": "9.0.22",
+       "startIncluding": "9.0.0"
       },
       {
-       "startIncluding": "10.0.0",
-       "endExcluding": "10.0.14"
+       "endExcluding": "10.0.14",
+       "startIncluding": "10.0.0"
       }
      ]
     }
@@ -3228,12 +3228,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     },
@@ -3246,16 +3246,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0.0",
-       "endExcluding": "8.0.33"
+       "endExcluding": "8.0.33",
+       "startIncluding": "8.0.0"
       },
       {
-       "startIncluding": "9.0.0",
-       "endExcluding": "9.0.22"
+       "endExcluding": "9.0.22",
+       "startIncluding": "9.0.0"
       },
       {
-       "startIncluding": "10.0.0",
-       "endExcluding": "10.0.14"
+       "endExcluding": "10.0.14",
+       "startIncluding": "10.0.0"
       }
      ]
     }
@@ -3279,12 +3279,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     },
@@ -3297,16 +3297,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0.0",
-       "endExcluding": "8.0.33"
+       "endExcluding": "8.0.33",
+       "startIncluding": "8.0.0"
       },
       {
-       "startIncluding": "9.0.0",
-       "endExcluding": "9.0.22"
+       "endExcluding": "9.0.22",
+       "startIncluding": "9.0.0"
       },
       {
-       "startIncluding": "10.0.0",
-       "endExcluding": "10.0.14"
+       "endExcluding": "10.0.14",
+       "startIncluding": "10.0.0"
       }
      ]
     }
@@ -3330,12 +3330,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     },
@@ -3348,16 +3348,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0.0",
-       "endExcluding": "8.0.33"
+       "endExcluding": "8.0.33",
+       "startIncluding": "8.0.0"
       },
       {
-       "startIncluding": "9.0.0",
-       "endExcluding": "9.0.22"
+       "endExcluding": "9.0.22",
+       "startIncluding": "9.0.0"
       },
       {
-       "startIncluding": "10.0.0",
-       "endExcluding": "10.0.14"
+       "endExcluding": "10.0.14",
+       "startIncluding": "10.0.0"
       }
      ]
     }
@@ -3381,12 +3381,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     },
@@ -3399,16 +3399,16 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "8.0.0",
-       "endExcluding": "8.0.33"
+       "endExcluding": "8.0.33",
+       "startIncluding": "8.0.0"
       },
       {
-       "startIncluding": "9.0.0",
-       "endExcluding": "9.0.22"
+       "endExcluding": "9.0.22",
+       "startIncluding": "9.0.0"
       },
       {
-       "startIncluding": "10.0.0",
-       "endExcluding": "10.0.14"
+       "endExcluding": "10.0.14",
+       "startIncluding": "10.0.0"
       }
      ]
     }
@@ -3432,12 +3432,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     }
@@ -3461,12 +3461,12 @@
      "ransomware": false,
      "affected": [
       {
-       "startIncluding": "6.0.0",
-       "endExcluding": "6.0.23"
+       "endExcluding": "6.0.23",
+       "startIncluding": "6.0.0"
       },
       {
-       "startIncluding": "7.0.0",
-       "endExcluding": "7.0.12"
+       "endExcluding": "7.0.12",
+       "startIncluding": "7.0.0"
       }
      ]
     }
